@@ -21,7 +21,7 @@ system-tray
 desktop-app
 electron
 electron-app
-system-wide
+byok
 text-rewriting
 rewrite-text
 ai-productivity
@@ -33,13 +33,14 @@ anthropic
 claude
 gemini
 grok
-byok
 ```
+
+Note: GitHub allows a maximum of 20 topics per repository, so this list is in priority order rather than a set to apply in full.
 
 Repository description (160 chars max):
 
 ```
-System-wide AI writing assistant for Mac & Windows. Select text in any app, press a shortcut, get it rewritten in place. Profiles + per-app defaults.
+AI prompt & writing assistant for Mac & Windows. Select text in any app, press a shortcut, get it rewritten. Writing + coding modes, profiles, per-app defaults.
 ```
 
 Website: https://promptdc.com
