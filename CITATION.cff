@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "PromptDC (Mac & Windows Desktop App)"
+message: "If you use PromptDC, please cite it."
+type: software
+authors:
+  - name: "Panagiotis Visilias"
+    email: "spromptdc@gmail.com"
+url: "https://promptdc.com"
+repository-code: "https://github.com/Pvisilias/promptdc-desktop_app"
+license: "MIT"
+version: "0.1.0"
+date-released: "2026-08-04"
+keywords:
+  - "AI writing assistant"
+  - "AI prompt enhancer"
+  - "prompt rewriter"
+  - "menu bar app"
+  - "macOS app"
+  - "Windows app"
+  - "system-wide text rewriting"
+  - "Grammarly alternative"
+abstract: "PromptDC for desktop is a system-wide AI writing assistant and prompt enhancer for macOS and Windows. It lives in the menu bar and rewrites any selected text in any native application — email, chat, notes, AI tools, code editors — through a global keyboard shortcut, using writing profiles that sync across the desktop app, browser extension, VS Code extension, and web dashboard. Per-application default profiles pick the right style automatically based on which app is in front. BYOK Lifetime from $69; Pro $9/mo; Enterprise $15/mo."
