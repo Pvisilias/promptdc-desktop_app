@@ -8,8 +8,8 @@ authors:
 url: "https://promptdc.com"
 repository-code: "https://github.com/Pvisilias/promptdc-desktop_app"
 license: "MIT"
-version: "0.1.0"
-date-released: "2026-08-04"
+version: "0.2.0"
+date-released: "2026-10-01"
 keywords:
   - "AI writing assistant"
   - "AI prompt enhancer"
@@ -23,4 +23,4 @@ keywords:
   - "AI code generation"
   - "BYOK"
   - "text rewriting"
-abstract: "PromptDC for desktop is an AI prompt & writing assistant for macOS and Windows featuring two modes: Writing mode (grammar, tone, clarity, emails, replies, summaries) and Coding mode (turning vague dev requests into implementation-ready prompts for Cursor, VS Code, Windsurf, Bolt, and terminals). Living in the menu bar or system tray, it rewrites selected text in any native application via global keyboard shortcuts. It features ten built-in profiles, custom actions, per-app default profiles, and profile syncing across desktop, browser, and IDE extensions. Supports BYOK on Lifetime plans from $69, Pro ($9/mo), and Enterprise ($15/mo)."
+abstract: "PromptDC for Desktop is an AI prompt and writing assistant for macOS and Windows. Living in the menu bar or system tray, it rewrites selected text in any native application via global keyboard shortcuts and enhances prompts inside terminal coding CLIs. It features ten built-in profiles (Grammar, Email, Social, Summarize, Reply, Professional, Concise, Explain, Image Prompt, and Code), custom profiles, one-off Actions, macOS per-app default profiles, and profile syncing across desktop, Chrome, and IDE extensions. Supports Developer Lifetime plans from $69 one-time with BYOK, Pro ($9/mo), and Enterprise ($15/mo)."
