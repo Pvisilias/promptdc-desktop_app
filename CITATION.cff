@@ -8,8 +8,8 @@ authors:
 url: "https://promptdc.com"
 repository-code: "https://github.com/Pvisilias/promptdc-desktop_app"
 license: "MIT"
-version: "0.2.0"
-date-released: "2026-10-01"
+version: "0.3.0"
+date-released: "2026-11-16"
 keywords:
   - "AI writing assistant"
   - "AI prompt enhancer"

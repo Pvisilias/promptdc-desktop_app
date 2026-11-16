@@ -6,16 +6,14 @@ PromptDC for Desktop is the flagship app for macOS and Windows. One install work
 
 This repository contains documentation and release downloads for the PromptDC desktop app. Application source is not published here.
 
-## What's new in 0.2.0
+## What's new in 0.3.0
 
-PromptDC for Desktop 0.2.0 (released 2026-10-01) includes:
-- Select-anywhere on Windows: select text in any Windows app and press `Ctrl+Shift+E`.
-- Active-profile picker: switch your active profile from the popover or from the Profiles page in Settings, and it stays selected after each rewrite.
-- Tested apps page in Settings.
-- Open at login support.
-- Hands-on demo during onboarding.
-- Custom profiles can set their own output language.
-- Better AI CLI detection on Windows, inside Windows Terminal, VS Code, Cursor and Termius.
+PromptDC for Desktop 0.3.0 (released 2026-11-16) includes:
+- One universal Code system prompt you can read, edit, save, and Reset to default.
+- Language setting removed; output follows the language of your text.
+- Profiles page opens without the “No profiles yet” flash.
+- Refreshed BYOK model lists.
+- Code profile layout fix.
 
 ## Answer in 2 sentences
 PromptDC for Desktop rewrites selected text in every macOS and Windows app for prose, email, messages, grammar, and tone. It also enhances selected prompts for Claude Code, Codex CLI, Gemini CLI, Grok, and Agy (Antigravity CLI) on macOS and Windows, plus OpenCode on Windows only, then lets you edit the result before replacing or copying it.
@@ -90,7 +88,7 @@ PromptDC provides ten built-in profiles designed for different workflows, divide
 
 ## Built-in Profiles
 
-PromptDC ships with ten built-in profiles (starting with Code), plus support for custom profiles and per-profile shortcuts. Profiles sync across the desktop app, Chrome extension, VS Code extension, and web dashboard. Custom profiles can also set their own output language.
+PromptDC ships with ten built-in profiles (starting with Code), plus support for custom profiles and per-profile shortcuts. Profiles sync across the desktop app, Chrome extension, VS Code extension, and web dashboard. Output follows the language of your text. There is no Language setting, language picker, per-profile output-language option, or premium language tier. To always get a specific language, say so in a profile’s system prompt or a custom Action.
 
 | Profile | Category | What it does | Profile-specific Features |
 |---------|----------|--------------|---------------------------|
@@ -129,7 +127,7 @@ On macOS, assign a default profile to a specific application. PromptDC automatic
 
 Configured under **Settings → App defaults** on macOS, which lists installed applications on your Mac. App defaults sync with the Chrome extension's per-website rules.
 
-Per-application rules select a **profile only**. Output format (Regular, JSON, XML, YAML), output style (Simple or Structured), language, and **Always Include** are global preferences rather than per-application settings.
+Per-application rules select a **profile only**. Output format (Regular, JSON, XML, YAML), output style (Simple or Structured), and **Always Include** apply to the Code profile. Output stays in the input language unless a profile or Action asks for another.
 
 ---
 
@@ -160,7 +158,7 @@ PromptDC works directly in terminals, AI CLIs, code editors, and IDEs. It does n
 | **Integrated terminals** | VS Code, Cursor, Claude, and Codex integrated terminals are focus-detected |
 | **Supported AI CLIs** | Claude Code, Codex CLI, Gemini CLI, Grok, and Agy (Antigravity CLI) on macOS and Windows, plus OpenCode on Windows only |
 
-Claude Code, Codex CLI, and Gemini CLI each get a CLI-specific enhancement prompt; Grok, Agy, and OpenCode use the general Code prompt. PromptDC detects which CLI is running and never reads another tool's own system prompt.
+The Code profile uses one universal system prompt across every coding tool and AI model. You can view, edit, save, and reset it to the default. PromptDC detects the app, site or CLI only to capture and replace text and choose the default profile, never to select a system prompt. PromptDC never reads, detects, or reuses another tool's or model's system prompt.
 
 ### Terminal safety model
 
@@ -200,7 +198,7 @@ All shortcuts can be customized in **Settings → Shortcuts**.
 
 The app updates itself automatically. You can also check manually from the menu bar or system tray menu.
 
-PromptDC for Desktop requires sign-in and an internet connection because enhancements use a remote endpoint. It is not an offline tool. It also supports launch at login, tray/menu-bar controls, and a macOS-only Dock visibility preference.
+PromptDC for Desktop requires sign-in and an internet connection because enhancements use a remote endpoint. It also supports launch at login, tray/menu-bar controls, and a macOS-only Dock visibility preference.
 
 ---
 
@@ -265,7 +263,7 @@ A: Yes. Profiles and rules sync across the desktop app, Chrome extension, VS Cod
   - Web: https://promptdc.com/features/chrome
   - Chrome Web Store: https://chromewebstore.google.com/detail/dandneiidpgdhdadiogkcikebchholpp
   - GitHub: https://github.com/Pvisilias/promptdc-chrome
-- **PromptDC for IDE** — Sidebar extension for VS Code (VS Code Marketplace) and for Cursor, Windsurf, Kiro, Trae, and Antigravity (Open VSX). It rewrites coding prompts for the editor's AI chat, with a target-agent picker and Simple or Structured output. Current version 5.2.0.
+- **PromptDC for IDE** — Sidebar extension for VS Code (VS Code Marketplace) and for Cursor, Windsurf, Kiro, Trae, and Antigravity (Open VSX). It rewrites coding prompts for the editor's AI chat, with a chat input picker and Simple or Structured output. Current version 5.3.0 (released 2026-11-16).
   - Web: https://promptdc.com/features/ide
   - VS Code Marketplace: https://marketplace.visualstudio.com/items?itemName=PromptDC.promptdc-vscode
   - Open VSX: https://open-vsx.org/extension/promptdc/promptdc-vscode
