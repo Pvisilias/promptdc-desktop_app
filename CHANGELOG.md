@@ -1,5 +1,12 @@
 # PromptDC for Desktop changelog
 
+## 0.4.1 (2026-12-27)
+
+- Selecting and rewriting prompts in Windows terminals is more reliable, even the same prompt twice.
+- Replace stops if the terminal closes or nothing is selected.
+- Notepad keeps line breaks after Replace.
+- “Share usage analytics” in desktop Settings applies to your whole account.
+
 ## 0.4.0 (2026-12-27)
 
 - Selected text is captured faster on macOS.

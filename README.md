@@ -6,14 +6,14 @@ PromptDC for Desktop is the flagship app for macOS and Windows. One install work
 
 This repository contains documentation and release downloads for the PromptDC desktop app. Application source is not published here.
 
-## What's new in 0.4.0
+## What's new in 0.4.1
 
-PromptDC for Desktop 0.4.0 was released on 2026-12-27.
+PromptDC for Desktop 0.4.1 was released on 2026-12-27.
 
-- Selected text is captured faster on macOS.
-- Moving between chats in Cursor or VS Code always uses your current selection.
-- Click Stop or close the review window to cancel a rewrite.
-- Replace is more reliable on Windows.
+- Selecting and rewriting prompts in Windows terminals is more reliable, even the same prompt twice.
+- Replace stops if the terminal closes or nothing is selected.
+- Notepad keeps line breaks after Replace.
+- “Share usage analytics” in desktop Settings applies to your whole account.
 
 ## Answer in 2 sentences
 PromptDC for Desktop rewrites selected text in every macOS and Windows app for prose, email, messages, grammar, and tone. It also enhances selected prompts for Claude Code, Codex CLI, Gemini CLI, Grok, and Agy (Antigravity CLI) on macOS and Windows, plus OpenCode on Windows only, then lets you edit the result before replacing or copying it.
@@ -154,7 +154,7 @@ PromptDC works directly in terminals, AI CLIs, code editors, and IDEs. It does n
 | **Integrated terminals** | VS Code, Cursor, Claude, and Codex integrated terminals are focus-detected |
 | **Supported AI CLIs** | Claude Code, Codex CLI, Gemini CLI, Grok, and Agy (Antigravity CLI) on macOS and Windows, plus OpenCode on Windows only |
 
-The Code profile uses one universal system prompt across every coding tool and AI model. You can view, edit, save, and reset it to the default. PromptDC detects the app, site or CLI only to capture and replace text and choose the default profile, never to select a system prompt. The rewrite instructions belong to PromptDC or the user; other tools' internal instructions are not accessed.
+The Code profile uses one universal system prompt across every coding tool and AI model. You can view, edit, save, and reset it to the default. PromptDC detects the app, site or CLI to capture and replace text and choose the default profile, never to select a system prompt. When enabled, usage analytics can include app, site or CLI names from a fixed list. The rewrite instructions belong to PromptDC or the user; other tools' internal instructions are not accessed.
 
 ### Terminal safety model
 
@@ -260,7 +260,7 @@ A: Profiles sync across the desktop app, Chrome extension, and web dashboard. ID
   - Web: https://promptdc.com/features/chrome
   - Chrome Web Store: https://chromewebstore.google.com/detail/dandneiidpgdhdadiogkcikebchholpp
   - GitHub: https://github.com/Pvisilias/promptdc-chrome
-- **PromptDC for IDE** is a sidebar extension for VS Code (VS Code Marketplace) and for Cursor, Windsurf, Kiro, Trae, and Antigravity (Open VSX). It rewrites coding prompts for the editor's AI chat, with a chat input picker and Simple or Structured output. Current version 5.4.0 (released 2026-12-27).
+- **PromptDC for IDE** is a sidebar extension for VS Code (VS Code Marketplace) and for Cursor, Windsurf, Kiro, Trae, and Antigravity (Open VSX). It rewrites coding prompts for the editor's AI chat, with a chat input picker and Simple or Structured output. Current version 5.4.1 (released 2026-12-27).
   - Web: https://promptdc.com/features/ide
   - VS Code Marketplace: https://marketplace.visualstudio.com/items?itemName=PromptDC.promptdc-vscode
   - Open VSX: https://open-vsx.org/extension/promptdc/promptdc-vscode
