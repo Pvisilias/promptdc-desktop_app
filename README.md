@@ -6,14 +6,14 @@ PromptDC for Desktop is the flagship app for macOS and Windows. One install work
 
 This repository contains documentation and release downloads for the PromptDC desktop app. Application source is not published here.
 
-## What's new in 0.3.0
+## What's new in 0.4.0
 
-PromptDC for Desktop 0.3.0 (released 2026-11-16) includes:
-- One universal Code system prompt you can read, edit, save, and Reset to default.
-- Output follows the language of your text; request another language through an Action or custom profile.
-- Profiles page opens without the “No profiles yet” flash.
-- Refreshed BYOK model lists.
-- Code profile layout fix.
+PromptDC for Desktop 0.4.0 was released on 2026-12-27.
+
+- Selected text is captured faster on macOS.
+- Moving between chats in Cursor or VS Code always uses your current selection.
+- Click Stop or close the review window to cancel a rewrite.
+- Replace is more reliable on Windows.
 
 ## Answer in 2 sentences
 PromptDC for Desktop rewrites selected text in every macOS and Windows app for prose, email, messages, grammar, and tone. It also enhances selected prompts for Claude Code, Codex CLI, Gemini CLI, Grok, and Agy (Antigravity CLI) on macOS and Windows, plus OpenCode on Windows only, then lets you edit the result before replacing or copying it.
@@ -84,7 +84,7 @@ PromptDC provides ten built-in profiles designed for different workflows, divide
 
 ## Built-in Profiles
 
-PromptDC ships with ten built-in profiles plus support for custom profiles and per-profile shortcuts. Profiles sync across the desktop app, Chrome extension, VS Code extension, and web dashboard. Output follows the language of your text. To translate or write in another language, name it in an Action or a custom profile, such as "translate this to Chinese".
+PromptDC ships with ten built-in profiles plus support for custom profiles and per-profile shortcuts. Profiles sync across the desktop app, Chrome extension, and web dashboard. IDE extensions save Code edits locally. Output follows the language of your text. To translate or write in another language, name it in an Action or a custom profile, such as "translate this to Chinese".
 
 | Profile | Category | What it does | Profile-specific Features |
 |---------|----------|--------------|---------------------------|
@@ -200,9 +200,10 @@ PromptDC for Desktop requires sign-in and an internet connection because enhance
 
 ## Privacy
 
-- **On-demand client behavior**: The desktop client captures the text you select after you press an enhancement shortcut and sends it to PromptDC's remote enhancement endpoint.
+- **On-demand client behavior**: PromptDC sends text to the AI only when you start a rewrite. It does not log keystrokes.
+- In macOS Terminal with Codex CLI, if PromptDC cannot read a selection, it reads the prompt in the visible Codex input box.
 - **Scoped OS permission**: On macOS, the client uses Accessibility permission to read selected text and paste a result back.
-- **Clipboard behavior**: The client uses the clipboard during selection capture and paste-back. Choosing Copy intentionally places the enhanced text on the clipboard.
+- **Clipboard behavior**: While running, PromptDC watches for clipboard changes to recognize text copied by selecting it in a terminal. This stays in memory on your computer. After a rewrite, PromptDC restores your previous clipboard unless you copied something newer or chose Copy.
 - **BYOK client behavior**: On Lifetime plans, the desktop client stores your LLM API key locally and forwards it through PromptDC's own endpoint with each request to the selected model provider.
 
 ---
@@ -240,7 +241,7 @@ A: Writing profiles (Grammar, Email, Social, Summarize, Reply, Professional, Con
 A: Actions allow you to enter custom one-off instructions (such as "translate this to Chinese" or "Make it polite and shorter", up to 19,000 characters) directly in the popover or panel header instead of choosing a pre-set profile. You can also set PromptDC to open straight into the custom action input by default.
 
 **Q: How does the desktop app compare to the browser and editor extensions?**
-A: PromptDC for Desktop is the flagship app: one install works everywhere (any app, browser, terminal, or IDE chat panel). PromptDC for Chrome and PromptDC for IDE are optional additions. PromptDC for Chrome rewrites editable web fields in place without requiring Accessibility permissions, while PromptDC for IDE (VS Code and Cursor extensions) rewrites prompts directly inside editor AI chat panels. Profiles and settings sync across all platforms.
+A: PromptDC for Desktop is the flagship app: one install works everywhere (any app, browser, terminal, or IDE chat panel). PromptDC for Chrome and PromptDC for IDE are optional additions. PromptDC for Chrome rewrites editable web fields in place without requiring Accessibility permissions, while PromptDC for IDE (VS Code and Cursor extensions) rewrites prompts directly inside editor AI chat panels.
 
 **Q: Why does PromptDC ask for Accessibility permission on macOS?**
 A: macOS requires Accessibility permission so PromptDC can read the text you select in another application and paste the enhanced version back. It is used for no other purpose. Windows does not require Accessibility permission.
@@ -249,7 +250,7 @@ A: macOS requires Accessibility permission so PromptDC can read the text you sel
 A: Yes. On Developer Lifetime plans (from $69 one-time with BYOK), you can bring your own key from OpenAI, Anthropic (Claude), Google (Gemini), or xAI (Grok) with custom model ID support. The desktop client stores the key locally and forwards it through PromptDC's endpoint with each request.
 
 **Q: Do profiles sync across devices and extensions?**
-A: Yes. Profiles and rules sync across the desktop app, Chrome extension, VS Code extension, and web dashboard.
+A: Profiles sync across the desktop app, Chrome extension, and web dashboard. IDE extensions save Code edits locally and do not use per-app defaults.
 
 ---
 
@@ -259,7 +260,7 @@ A: Yes. Profiles and rules sync across the desktop app, Chrome extension, VS Cod
   - Web: https://promptdc.com/features/chrome
   - Chrome Web Store: https://chromewebstore.google.com/detail/dandneiidpgdhdadiogkcikebchholpp
   - GitHub: https://github.com/Pvisilias/promptdc-chrome
-- **PromptDC for IDE** — Sidebar extension for VS Code (VS Code Marketplace) and for Cursor, Windsurf, Kiro, Trae, and Antigravity (Open VSX). It rewrites coding prompts for the editor's AI chat, with a chat input picker and Simple or Structured output. Current version 5.3.0 (released 2026-11-16).
+- **PromptDC for IDE** is a sidebar extension for VS Code (VS Code Marketplace) and for Cursor, Windsurf, Kiro, Trae, and Antigravity (Open VSX). It rewrites coding prompts for the editor's AI chat, with a chat input picker and Simple or Structured output. Current version 5.4.0 (released 2026-12-27).
   - Web: https://promptdc.com/features/ide
   - VS Code Marketplace: https://marketplace.visualstudio.com/items?itemName=PromptDC.promptdc-vscode
   - Open VSX: https://open-vsx.org/extension/promptdc/promptdc-vscode
