@@ -5,18 +5,18 @@ PromptDC is a universal AI writing assistant and enhancer for macOS and Windows.
 
 Desktop App:
 - PromptDC for Desktop is the flagship app for macOS and Windows. One install works everywhere: select text in any app, any browser, an IDE chat panel or a terminal, press the shortcut, review the editable result, then Replace or Copy. PromptDC for Chrome and PromptDC for IDE are optional additions.
-- Current desktop version: 0.4.1 (released 2026-12-27).
+- Current desktop version: 0.4.2 (released 2027-01-01).
 - Requires macOS 12.0 or later (Apple silicon and Intel builds) or Windows 10 and 11.
 - macOS requires Accessibility permission. Windows builds are not code-signed yet, so SmartScreen may warn on first run.
 - Lives in the macOS menu bar and Windows system tray to enhance selected prompts in terminals and selected text in any application via global keyboard shortcuts (Cmd+Shift+E on macOS, Ctrl+Shift+E on Windows).
 - Includes a standalone Enhance panel (Cmd+Shift+U on macOS, Ctrl+Shift+U on Windows) for pasting or typing text directly without selecting existing text.
-- New in 0.4.1: Terminal rewrites on Windows are more reliable. Replace stops if the terminal app was closed. A typed prompt stays in place when nothing is selected. Notepad keeps line breaks. “Share usage analytics” in desktop Settings applies to your whole account.
+- New in 0.4.2: On Mac, Replace is more reliable in browsers, code editors and terminals, including after you move the review window. On Mac, multi-line terminal prompts are replaced in full, and Replace stops if you switch to another window. Requests with your own API key can run longer, so slower models can finish. “Share usage analytics” now includes the names of the apps and websites where you use PromptDC, never your text.
 - Requires sign-in and an internet connection because enhancement uses a remote endpoint.
 
 Terminal support:
 - Tested and supported CLIs: Claude Code, Codex CLI, Gemini CLI, Grok, and Agy (Antigravity CLI) on macOS and Windows, plus OpenCode on Windows only.
 - The Code profile uses one universal system prompt across every coding tool and AI model. You can view, edit, save, and reset it to the default.
-- PromptDC detects the app, site or CLI to capture and replace text and choose the default profile, never to select a system prompt. When enabled, usage analytics can include app, site or CLI names from a fixed list. The rewrite instructions belong to PromptDC or the user; other tools' internal instructions are not accessed.
+- PromptDC detects the app, site or CLI to capture and replace text and choose the default profile, never to select a system prompt. When enabled, usage analytics can include app, site or CLI names. For websites this is the main domain only, such as example.com. The rewrite instructions belong to PromptDC or the user; other tools' internal instructions are not accessed.
 - Recognized macOS terminals: Terminal.app, iTerm2, Warp, Ghostty, Kitty, Alacritty, Hyper, WezTerm, Rio, Tabby, SecureCRT, Termius.
 - Recognized Windows terminals: Windows Terminal, Command Prompt, PowerShell, PowerShell Core, Alacritty, WezTerm, Mintty, Kitty, ConEmu, Cmder, Tabby, Hyper, Wave Terminal.
 - Integrated terminals in VS Code, Cursor, Claude, and Codex are focus-detected.
@@ -138,7 +138,7 @@ Other surfaces:
 - PromptDC for Chrome — rewrites editable web fields in place, works on selected text on any page (copies the result on read-only pages), has a sidebar Enhance panel, per-website default profiles, and needs no Accessibility permission.
   Store: https://chromewebstore.google.com/detail/dandneiidpgdhdadiogkcikebchholpp
   Repo: https://github.com/Pvisilias/promptdc-chrome
-- PromptDC for IDE is a sidebar extension for VS Code (VS Code Marketplace) and for Cursor, Windsurf, Kiro, Trae and Antigravity (Open VSX). It rewrites coding prompts for the editor's AI chat, with a chat input picker and Simple or Structured output. Current version 5.4.1 (released 2026-12-27).
+- PromptDC for IDE is a sidebar extension for VS Code (VS Code Marketplace) and for Cursor, Windsurf, Kiro, Trae and Antigravity (Open VSX). It rewrites coding prompts for the editor's AI chat, with a chat input picker and Simple or Structured output. Current version 5.4.2 (released 2027-01-01).
   Marketplace: https://marketplace.visualstudio.com/items?itemName=PromptDC.promptdc-vscode
   Open VSX: https://open-vsx.org/extension/promptdc/promptdc-vscode
   Repos: https://github.com/Pvisilias/promptdc-vscode and https://github.com/Pvisilias/promptdc-cursor
