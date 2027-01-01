@@ -260,7 +260,7 @@ A: Profiles sync across the desktop app, Chrome extension, and web dashboard. ID
   - Web: https://promptdc.com/features/chrome
   - Chrome Web Store: https://chromewebstore.google.com/detail/dandneiidpgdhdadiogkcikebchholpp
   - GitHub: https://github.com/Pvisilias/promptdc-chrome
-- **PromptDC for IDE** is a sidebar extension for VS Code (VS Code Marketplace) and for Cursor, Windsurf, Kiro, Trae, and Antigravity (Open VSX). It rewrites coding prompts for the editor's AI chat, with a chat input picker and Simple or Structured output. Current version 5.4.2 (released 2027-01-01).
+- **PromptDC for IDE** is a sidebar extension for VS Code (VS Code Marketplace) and for Cursor, Windsurf, Kiro, Trae, and Antigravity (Open VSX). It rewrites coding prompts for the editor's AI chat, with a chat input picker and Simple or Structured output. 5.4.3 is the target for VS Code and Cursor. Check each store for availability.
   - Web: https://promptdc.com/features/ide
   - VS Code Marketplace: https://marketplace.visualstudio.com/items?itemName=PromptDC.promptdc-vscode
   - Open VSX: https://open-vsx.org/extension/promptdc/promptdc-vscode
